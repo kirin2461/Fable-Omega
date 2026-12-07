@@ -1,0 +1,33 @@
+# Local build and generated artifacts
+/build/
+/build-*/
+/checkpoints/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Local datasets generated outside the curated repository corpus
+/dataset_out/
+/clean_opencode_data/
+
+# IDE and OS files
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+
+# Large local model and binary artifacts
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+*.exe
+*.dll
+*.so
